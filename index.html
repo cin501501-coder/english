@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>초등 영어 타자 연습</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&family=Noto+Sans+KR:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <h1>🌟 즐거운 영어 타자 🌟</h1>
+            <div class="header-buttons">
+                <button id="homeBtn" style="display: none;">🏠 처음으로</button>
+            </div>
+        </header>
+
+        <!-- 1. 시작 화면 (메뉴) -->
+        <main id="startScreen" class="start-screen">
+            <div class="character-image">📚</div>
+            <h2>어떤 연습을 해볼까요?</h2>
+            <div class="menu-buttons">
+                <button class="menu-btn" data-mode="alphabet">
+                    <span class="btn-icon">🅰️</span>
+                    <span>알파벳 연습</span>
+                </button>
+                <button class="menu-btn" data-mode="word">
+                    <span class="btn-icon">🍎</span>
+                    <span>단어 연습</span>
+                </button>
+                <button class="menu-btn" data-mode="sentence">
+                    <span class="btn-icon">📝</span>
+                    <span>문장 연습</span>
+                </button>
+            </div>
+        </main>
+
+        <!-- 1.5. 레벨 선택 화면 -->
+        <main id="levelScreen" class="start-screen" style="display: none;">
+            <div class="character-image">🎯</div>
+            <h2>어느 학년 수준으로 해볼까요?</h2>
+            <div class="menu-buttons" style="flex-wrap: wrap; justify-content: center; max-width: 800px;">
+                <button class="menu-btn level-btn" data-level="3">
+                    <span class="btn-icon">🐥</span>
+                    <span>3학년</span>
+                </button>
+                <button class="menu-btn level-btn" data-level="4">
+                    <span class="btn-icon">🌱</span>
+                    <span>4학년</span>
+                </button>
+                <button class="menu-btn level-btn" data-level="5">
+                    <span class="btn-icon">🌿</span>
+                    <span>5학년</span>
+                </button>
+                <button class="menu-btn level-btn" data-level="6">
+                    <span class="btn-icon">🌳</span>
+                    <span>6학년</span>
+                </button>
+            </div>
+            <button class="back-btn" id="backToMenuBtn">⬅️ 이전으로</button>
+        </main>
+
+        <!-- 2. 연습 화면 -->
+        <main id="practiceScreen" class="practice-screen" style="display: none;">
+            <div class="stats-bar">
+                <div class="stat-box">정확도: <span id="accuracy" class="highlight-text">100</span>%</div>
+                <div class="stat-box">진행도: <span id="progress" class="highlight-text">0</span> / 10</div>
+            </div>
+
+            <div class="display-area">
+                <div class="target-text" id="targetText">A</div>
+                <div class="meaning-text" id="meaningText"></div>
+            </div>
+
+            <div class="keyboard-container" id="keyboard">
+                <!-- 키보드는 JavaScript로 동적 생성됩니다 -->
+            </div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
